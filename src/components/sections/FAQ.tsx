@@ -17,7 +17,7 @@ const faqs = [
   },
 ];
 
-const WHATSAPP_LINK = 'https://wa.me/6281234567890?text=Halo%20Bagas%20Sensei,%20saya%20tertarik%20untuk%20mendaftar%20kelas%20persiapan%20JLPT%20di%20DiN%20Japanese.%20Boleh%20minta%20info%20lebih%20lanjut?';
+const WHATSAPP_LINK = 'https://wa.me/6281312380029';
 
 export default function FAQ() {
   const [open, setOpen] = useState<number | null>(0);

@@ -7,8 +7,8 @@ const packages = [
     title: 'Kelas Persiapan JLPT N4',
     highlight: false,
     tiers: [
-      { type: 'Weekdays', price: '500.000', note: 'Senin–Jumat' },
-      { type: 'Weekend', price: '650.000', note: 'Sabtu–Minggu' },
+      { type: 'Weekdays', price: '500.000' },
+      { type: 'Weekend', price: '650.000' },
     ],
     features: [
       '8x live class per bulan',
@@ -24,8 +24,8 @@ const packages = [
     title: 'Kelas Persiapan JLPT N3',
     highlight: true,
     tiers: [
-      { type: 'Weekdays', price: '650.000', note: 'Senin–Jumat' },
-      { type: 'Weekend', price: '800.000', note: 'Sabtu–Minggu' },
+      { type: 'Weekdays', price: '650.000' },
+      { type: 'Weekend', price: '800.000' },
     ],
     features: [
       '8x live class per bulan',
@@ -103,7 +103,7 @@ export default function Pricing() {
                         </span>
                       </div>
                       <div className="text-xs text-gray-400 mt-0.5">
-                        /bulan · {tier.note}
+                        /bulan
                       </div>
                     </div>
                   ))}

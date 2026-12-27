@@ -443,7 +443,7 @@ export default function Pricing() {
         </div>
 
         {/* Pilihan akses LMS mandiri dan program N5 */}
-        <div className="mt-16 border-t border-slate-200 pt-12">
+        <div id="harga-mandiri" className="mt-16 border-t border-slate-200 pt-12 scroll-mt-20">
           <Reveal className="text-center max-w-2xl mx-auto">
             <h3 className="text-2xl sm:text-3xl font-extrabold text-blue-950 tracking-tight">
               Pilihan Belajar Mandiri &amp; Kelas N5

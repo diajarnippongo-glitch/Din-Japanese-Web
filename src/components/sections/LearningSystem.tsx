@@ -1,70 +1,81 @@
 import { Video, BookOpen, Target, FileCheck2 } from 'lucide-react';
 import Reveal from '@/components/Reveal';
+import LmsShowcaseCarousel from '@/components/LmsShowcaseCarousel';
 
 const points = [
   {
     icon: Video,
     title: 'Live Class via Google Meet',
-    desc: '8x pertemuan per bulan / 2x seminggu, langsung bersama sensei secara interaktif.',
-  },
-  {
-    icon: FileCheck2,
-    title: 'PR & Tugas Rutin',
-    desc: 'Dilengkapi dengan PR dan tugas rutin untuk mengukur pemahaman setiap pertemuan.',
+    desc: '8x pertemuan per bulan (2x seminggu). Kita belajar interaktif, jadi kamu bisa langsung tanya bagian yang belum jelas.',
   },
   {
     icon: Target,
-    title: 'Bedah Kasus Soal JLPT',
-    desc: 'Fokus utama pada bedah kasus soal ujian JLPT sebelumnya, mengupas pola ujian, tips & trik jitu mengerjakan soal.',
+    title: 'Bedah Pola Soal JLPT',
+    desc: 'Kita kupas soal-soal JLPT tahun sebelumnya supaya kamu terbiasa mengenali pola pertanyaan dan pengecohnya.',
+  },
+  {
+    icon: FileCheck2,
+    title: 'PR & Evaluasi Terjadwal',
+    desc: 'Setiap pertemuan ada latihan dan tugas terarah untuk mengecek apakah materi minggu itu sudah benar-benar kamu pahami.',
   },
   {
     icon: BookOpen,
-    title: 'Materi Paling Sering Keluar',
-    desc: 'Berfokus pada materi yang paling sering keluar di ujian JLPT sesungguhnya agar belajar lebih efisien.',
+    title: 'Fokus Materi Sering Diujikan',
+    desc: 'Waktu 3 bulan dipakai efisien untuk mematangkan kanji, kosakata, bunpou, dokkai, dan choukai yang paling sering keluar.',
   },
 ];
 
 export default function LearningSystem() {
   return (
-    <section id="sistem" className="py-24 bg-gray-50 scroll-mt-16">
+    <section id="sistem" className="py-16 sm:py-24 bg-slate-50 scroll-mt-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <Reveal className="text-center max-w-2xl mx-auto">
-          <span className="text-red-600 font-semibold text-sm uppercase tracking-wider">
-            Sistem Belajar
-          </span>
-          <h2 className="mt-3 text-3xl sm:text-4xl font-extrabold text-blue-950">
-            Sistem Belajar Kami
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-blue-950 tracking-tight">
+            Cara Kita Belajar di Kelas &amp; LMS
           </h2>
-          <p className="mt-4 text-gray-600 leading-relaxed">
-            Metode belajar yang terstruktur, fokus, dan terbukti membantu siswa
-            menguasai bahasa Jepang dan lulus ujian JLPT.
+          <p className="mt-3.5 text-slate-600 text-base sm:text-lg leading-relaxed">
+            Aku memadukan sesi live dua kali seminggu dengan latihan harian di
+            Web App DinJP LMS supaya materi yang sudah kita bahas tidak cepat
+            lupa.
           </p>
         </Reveal>
 
-        <div className="mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        {/* Interactive Web App DinJP LMS Showcase Carousel */}
+        <Reveal delay={80} className="mt-10 sm:mt-12">
+          <LmsShowcaseCarousel />
+        </Reveal>
+
+        <div className="mt-10 sm:mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
           {points.map((p, i) => (
-            <Reveal key={p.title} delay={i * 120}>
-              <div className="group h-full rounded-2xl bg-white border border-gray-100 p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-                <div className="w-12 h-12 rounded-xl bg-red-50 flex items-center justify-center mb-5 group-hover:bg-red-600 transition-colors">
-                  <p.icon className="w-6 h-6 text-red-600 group-hover:text-white transition-colors" />
+            <Reveal key={p.title} delay={i * 75} className="flex">
+              <div className="card-interactive group w-full rounded-2xl bg-white border border-slate-200/90 p-6 hover:border-blue-900/25 hover:shadow-lg">
+                <div className="flex items-center gap-3.5 mb-3.5">
+                  <div className="shrink-0 w-11 h-11 rounded-xl bg-red-50 flex items-center justify-center group-hover:bg-red-600 transition-colors duration-200">
+                    <p.icon
+                      aria-hidden="true"
+                      className="w-5 h-5 text-red-600 group-hover:text-white transition-colors duration-200"
+                    />
+                  </div>
+                  <h3 className="font-bold text-blue-950 text-base sm:text-lg leading-snug">
+                    {p.title}
+                  </h3>
                 </div>
-                <h3 className="font-bold text-blue-950 text-lg mb-2">
-                  {p.title}
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">{p.desc}</p>
+                <p className="text-slate-600 text-sm leading-relaxed">
+                  {p.desc}
+                </p>
               </div>
             </Reveal>
           ))}
         </div>
 
-        <Reveal delay={200}>
-          <div className="mt-12 rounded-2xl bg-blue-900 p-8 sm:p-10 text-center">
-            <p className="text-blue-100 text-lg leading-relaxed max-w-3xl mx-auto">
-              <span className="text-white font-semibold">
-                Setiap pertemuan minimal 2 jam
+        <Reveal delay={160}>
+          <div className="mt-10 sm:mt-12 rounded-2xl bg-blue-950 p-6 sm:p-9 text-center">
+            <p className="text-blue-100 text-base sm:text-lg leading-relaxed max-w-3xl mx-auto">
+              <span className="text-white font-bold">
+                Setiap sesi live berdurasi minimal 2 jam
               </span>{' '}
-              — dirancang khusus untuk memaksimalkan fokus belajar dan pemahaman
-              mendalam.
+              selama program 3 bulan, jadi kita punya waktu cukup untuk bahas
+              materi, latihan membaca soal, dan diskusi langsung sampai paham.
             </p>
           </div>
         </Reveal>

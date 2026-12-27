@@ -1,6 +1,7 @@
 import { MessageCircle } from 'lucide-react';
 
-const WHATSAPP_LINK = 'https://wa.me/YOURNUMBER';
+const WHATSAPP_LINK =
+  'https://wa.me/6281312380029?text=Halo%20Sensei%2C%20saya%20ingin%20bertanya%20tentang%20kelas%20JLPT%20di%20DiN%20Japanese.';
 
 export default function FloatingWhatsApp() {
   return (
@@ -8,12 +9,14 @@ export default function FloatingWhatsApp() {
       href={WHATSAPP_LINK}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat via WhatsApp"
-      className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 group"
+      aria-label="Chat Bagas Sensei via WhatsApp"
+      className="floating-wa fixed bottom-3.5 right-3.5 sm:bottom-5 sm:right-5 z-40 group rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2"
     >
-      <span className="absolute inset-0 rounded-full bg-green-500 animate-ping opacity-20" />
-      <span className="relative flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-green-500 hover:bg-green-600 shadow-xl shadow-green-600/30 transition-all hover:scale-110 active:scale-95 animate-bounce">
-        <MessageCircle className="w-7 h-7 sm:w-8 sm:h-8 text-white fill-white/10" />
+      <span className="floating-wa-btn relative flex items-center justify-center rounded-full bg-green-700 text-white ring-2 ring-white shadow-lg shadow-slate-900/25">
+        <MessageCircle
+          aria-hidden="true"
+          className="w-5 h-5 sm:w-6 sm:h-6 text-white fill-white/15"
+        />
       </span>
     </a>
   );

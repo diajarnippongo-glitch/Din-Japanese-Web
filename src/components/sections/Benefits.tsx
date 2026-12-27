@@ -1,97 +1,105 @@
-import {
-  MessagesSquare,
-  Globe,
-  Layers,
-  Archive,
-  CreditCard,
-} from 'lucide-react';
+import { LayoutDashboard, CalendarClock, UserCheck } from 'lucide-react';
 import Reveal from '@/components/Reveal';
 
 const benefits = [
   {
-    icon: MessagesSquare,
-    title: 'Grup Diskusi & Konsultasi 24/7',
-    desc: 'Grup khusus untuk diskusi & konsultasi kapan saja bersama sensei dan teman belajar.',
+    icon: LayoutDashboard,
+    scopeLabel: 'Tersedia di Semua Akun LMS',
+    highlighted: false,
+    title: 'Perkembangan Belajar Lebih Terpantau',
+    desc: 'Aktivitas dan progres belajarmu tercatat di dashboard. Jadi, kamu bisa melihat perkembangan belajar dan mengetahui bagian mana yang masih perlu ditingkatkan.',
+    detail:
+      'Mencatat hari belajar aktif, daftar kosakata yang masih sering salah, tingkat akurasi latihan drill, dan riwayat skor kuis evaluasi.',
   },
   {
-    icon: Globe,
-    title: 'Akses Web App Progres Belajar',
-    desc: 'Pantau progres belajar, review materi, dan latihan soal kapan saja. Senilai Rp 400.000.',
-    badge: 'Senilai Rp 400.000',
+    icon: CalendarClock,
+    scopeLabel: 'Tersedia di Semua Akun LMS',
+    highlighted: false,
+    title: 'Kosakata Diulang di Waktu yang Tepat',
+    desc: 'Sistem pengulangan terjadwal membantumu mengulang kosakata yang sudah dipelajari agar tidak cepat terlupakan.',
+    detail:
+      'Menggunakan jadwal review Spaced Repetition (SRS) bertahap dari 1 hingga 21 hari sesuai tingkat penguasaanmu pada tiap kata.',
   },
   {
-    icon: Layers,
-    title: 'Flash Card Metode Anki',
-    desc: 'Flash card siap pakai dengan metode Anki untuk menghafal kos kata & kanji lebih cepat. Senilai Rp 400.000.',
-    badge: 'Senilai Rp 400.000',
-  },
-  {
-    icon: Archive,
-    title: 'Akses Penuh Materi & Rekaman',
-    desc: 'Akses penuh ke seluruh materi dan rekaman kelas untuk dipelajari kembali kapan pun.',
-  },
-  {
-    icon: CreditCard,
-    title: 'Fleksibilitas Cicilan',
-    desc: 'Pembayaran kelas bisa dicicil, membuat belajar bahasa Jepang lebih terjangkau.',
+    icon: UserCheck,
+    scopeLabel: 'Khusus Paket Pendampingan',
+    highlighted: true,
+    title: 'Belajar dengan Pendampingan Sensei',
+    desc: 'Kalau kamu membutuhkan arahan langsung selama belajar, tersedia paket pendampingan bersama Sensei. Pengguna paket Mandiri juga bisa mengajukan upgrade melalui menu Paket & Upgrade di LMS.',
+    detail:
+      'Sudah termasuk di Kelas Intensif N4 & N3. Akun Mandiri (N5 Gratis atau App Only N4/N3) tidak otomatis termasuk pendampingan sampai mengajukan upgrade.',
   },
 ];
 
 export default function Benefits() {
   return (
-    <section id="benefit" className="py-24 bg-white scroll-mt-16">
+    <section id="benefit" className="py-16 sm:py-24 bg-white scroll-mt-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <Reveal className="text-center max-w-2xl mx-auto">
-          <span className="text-red-600 font-semibold text-sm uppercase tracking-wider">
-            Benefit
-          </span>
-          <h2 className="mt-3 text-3xl sm:text-4xl font-extrabold text-blue-950">
-            Keuntungan Belajar di DiN Japanese
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-blue-950 tracking-tight">
+            Manfaat Belajar yang Kamu Rasakan
           </h2>
-          <p className="mt-4 text-gray-600 leading-relaxed">
-            Bukan hanya kelas biasa — kamu mendapatkan ekosistem belajar
-            lengkap untuk memaksimalkan peluang lulus JLPT.
+          <p className="mt-3.5 text-slate-600 text-base sm:text-lg leading-relaxed">
+            Fitur belajar di DinJP LMS dirancang supaya latihanmu tetap terarah
+            setiap hari, ditambah opsi pendampingan Sensei sesuai paket yang
+            kamu pilih.
           </p>
         </Reveal>
 
-        <div className="mt-14 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="mt-10 sm:mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 items-stretch">
           {benefits.map((b, i) => (
-            <Reveal key={b.title} delay={i * 100}>
-              <div className="group h-full rounded-2xl bg-gradient-to-b from-white to-gray-50 border border-gray-100 p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-                {b.badge && (
-                  <span className="inline-flex items-center mb-4 px-2.5 py-1 rounded-full bg-red-50 text-red-600 text-xs font-semibold border border-red-100">
-                    {b.badge}
+            <Reveal
+              key={b.title}
+              delay={i * 70}
+              className={`flex ${i === 2 ? 'md:col-span-2 lg:col-span-1' : ''}`.trim()}
+            >
+              <div
+                className={`card-interactive group w-full rounded-2xl bg-slate-50/70 p-6 sm:p-7 flex flex-col justify-between hover:bg-white hover:shadow-lg ${
+                  b.highlighted
+                    ? 'border border-red-200/90 hover:border-red-500/40'
+                    : 'border border-slate-200/90 hover:border-blue-900/25'
+                }`}
+              >
+                <div>
+                  <span
+                    className={`inline-flex items-center self-start mb-4 px-3 py-1 rounded-full text-xs font-bold border ${
+                      b.highlighted
+                        ? 'bg-red-50 text-red-700 border-red-200/90'
+                        : 'bg-white text-blue-950 border-slate-200'
+                    }`}
+                  >
+                    {b.scopeLabel}
                   </span>
-                )}
-                <div className="flex items-start gap-4">
-                  <div className="shrink-0 w-12 h-12 rounded-xl bg-blue-900 flex items-center justify-center group-hover:bg-red-600 transition-colors">
-                    <b.icon className="w-6 h-6 text-white" />
+
+                  <div className="flex items-start gap-4">
+                    <div
+                      className={`shrink-0 w-11 h-11 rounded-xl flex items-center justify-center transition-colors duration-200 ${
+                        b.highlighted
+                          ? 'bg-red-600 group-hover:bg-blue-950'
+                          : 'bg-blue-950 group-hover:bg-red-600'
+                      }`}
+                    >
+                      <b.icon className="w-5 h-5 text-white" aria-hidden="true" />
+                    </div>
+                    <div className="min-w-0">
+                      <h3 className="font-bold text-blue-950 text-lg mb-1.5 leading-snug">
+                        {b.title}
+                      </h3>
+                      <p className="text-slate-700 text-sm sm:text-[15px] leading-relaxed">
+                        {b.desc}
+                      </p>
+                    </div>
                   </div>
-                  <div>
-                    <h3 className="font-bold text-blue-950 text-lg mb-2 leading-tight">
-                      {b.title}
-                    </h3>
-                    <p className="text-gray-600 text-sm leading-relaxed">
-                      {b.desc}
-                    </p>
-                  </div>
+                </div>
+
+                <div className="mt-5 pt-3.5 border-t border-slate-200/80">
+                  <p className="text-xs text-slate-600 leading-relaxed">
+                    {b.detail}
+                  </p>
                 </div>
               </div>
             </Reveal>
           ))}
-
-          {/* Filler highlight card */}
-          <Reveal delay={benefits.length * 100}>
-            <div className="h-full rounded-2xl bg-red-600 p-7 flex flex-col justify-center items-center text-center shadow-lg shadow-red-600/20">
-              <p className="text-white font-bold text-2xl leading-tight">
-                Total Bonus
-                <br /> Senilai Rp 800.000+
-              </p>
-              <p className="mt-3 text-red-100 text-sm">
-                Web App + Flash Card Anki sudah termasuk dalam kelas kamu.
-              </p>
-            </div>
-          </Reveal>
         </div>
       </div>
     </section>

@@ -8,17 +8,20 @@ type RevealProps = {
   as?: 'div' | 'section' | 'li' | 'article';
 };
 
-export default function Reveal({ children, className = '', delay = 0, as = 'div' }: RevealProps) {
+export default function Reveal({
+  children,
+  className = '',
+  delay = 0,
+  as = 'div',
+}: RevealProps) {
   const { ref, visible } = useReveal<HTMLDivElement>();
   const Tag = as;
 
   return (
     <Tag
       ref={ref as never}
-      className={`transition-all duration-700 ease-out will-change-transform ${
-        visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-      } ${className}`}
-      style={{ transitionDelay: `${delay}ms` }}
+      className={`reveal-item ${visible ? 'is-visible' : ''} ${className}`.trim()}
+      style={delay > 0 ? { transitionDelay: `${delay}ms` } : undefined}
     >
       {children}
     </Tag>

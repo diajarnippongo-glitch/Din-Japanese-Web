@@ -78,7 +78,7 @@ export default function LearningPaths() {
 
               <div className="mt-6 pt-5 border-t border-slate-200/80">
                 <a
-                  href="#harga"
+                  href="#harga-mandiri"
                   className="btn-press min-h-[44px] w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-blue-950 hover:bg-blue-900 text-white font-bold text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-950 focus-visible:ring-offset-2"
                 >
                   <span>Lihat Paket App Only</span>
@@ -107,7 +107,7 @@ export default function LearningPaths() {
 
               <div className="mt-6 pt-5 border-t border-slate-200/80">
                 <a
-                  href="#harga"
+                  href="#harga-pendampingan"
                   className="btn-press min-h-[44px] w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600 focus-visible:ring-offset-2"
                 >
                   <span>Lihat Kelas Bersama Sensei</span>

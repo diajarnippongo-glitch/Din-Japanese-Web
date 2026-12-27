@@ -43,7 +43,7 @@ export default function Hero() {
               <ArrowRight className="w-5 h-5 shrink-0" aria-hidden="true" />
             </button>
             <a
-              href="#harga"
+              href="#harga-pendampingan"
               className="btn-press min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white text-blue-950 hover:bg-blue-50 font-bold text-base shadow-lg shadow-black/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-blue-950"
             >
               <span>Butuh Pendampingan Sensei?</span>

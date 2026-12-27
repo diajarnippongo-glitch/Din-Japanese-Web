@@ -246,9 +246,9 @@ export default function Pricing() {
 
 
 
-            <article className="rounded-2xl border border-slate-200 bg-white p-6 flex flex-col">
+            <article className="rounded-2xl border-2 border-blue-950/15 bg-blue-50/30 p-6 flex flex-col shadow-sm">
               <span className="self-start rounded-full bg-slate-100 text-blue-950 px-3 py-1 text-xs font-bold">
-                App Only · Tanpa kelas live
+                App Only · Belajar mandiri
               </span>
               <h4 className="mt-4 text-xl font-extrabold text-blue-950">App Only N3</h4>
               <p className="mt-2 text-sm text-slate-600 leading-relaxed">
@@ -332,7 +332,7 @@ export default function Pricing() {
             </span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-blue-950 tracking-tight">
+          <h2 id="harga-pendampingan" className="text-3xl sm:text-4xl font-extrabold text-blue-950 tracking-tight scroll-mt-20">
             Belajar dengan Pendampingan Sensei
           </h2>
           <p className="mt-3.5 text-slate-600 text-base sm:text-lg leading-relaxed">

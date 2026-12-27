@@ -5,6 +5,7 @@ import { getActivePromo } from '@/config/promoConfig';
 const links = [
   { id: 'sistem', label: 'Sistem Belajar' },
   { id: 'benefit', label: 'Fasilitas' },
+  { id: 'jalur-belajar', label: 'Jalur Belajar' },
   { id: 'instruktur', label: 'Instruktur' },
   { id: 'harga', label: 'Kelas & Harga' },
   { id: 'faq', label: 'FAQ' },
@@ -240,7 +241,7 @@ export default function Sidebar() {
               onClick={() => handleNav('harga')}
               className="btn-press w-full px-5 py-3.5 min-h-[48px] text-center font-bold text-white bg-red-600 hover:bg-red-500 rounded-xl shadow-lg shadow-black/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-400"
             >
-              Pilih Kelas N4 / N3
+              Lihat Pilihan Belajar
             </button>
           </div>
         </aside>

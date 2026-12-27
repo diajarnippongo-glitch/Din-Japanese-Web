@@ -25,34 +25,28 @@ export default function Hero() {
         {/* Primary copy & CTA: rendered directly above the fold without opacity-0 delay */}
         <div className="lg:col-span-7">
           <h1 className="text-[2rem] leading-[1.16] sm:text-5xl lg:text-[3.35rem] lg:leading-[1.12] font-extrabold text-white tracking-tight">
-            Belajar Bahasa Jepang Lebih Terarah,{' '}
-            <span className="text-red-400">Siapkan JLPT N4 &amp; N3</span>{' '}
-            Bareng Aku
+            Belajar Bahasa Jepang dengan Ritmemu,{' '}
+            <span className="text-red-400">Pakai DinJP LMS</span>
           </h1>
 
           <p className="mt-4 sm:mt-6 text-base sm:text-lg text-blue-100 max-w-xl leading-relaxed">
-            Di kelas live maksimal 10 siswa, aku mendampingi kamu membedah pola
-            soal JLPT sekaligus memahami cara pakainya sehari-hari. Di luar jam
-            kelas, kamu tetap punya Web App DinJP LMS untuk mengulang kosakata,
-            drill kalimat, dan simulasi CBT.
+            Belajar mandiri lewat aplikasi untuk memperkuat kosakata, latihan soal, dan persiapan JLPT. Pilih App Only sesuai level dan ritmemu. Kalau kamu merasa perlu arahan langsung, tersedia juga pilihan belajar dengan pendampingan Sensei.
           </p>
 
           <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4">
             <button
               type="button"
-              onClick={() => scrollTo('harga')}
+              onClick={() => scrollTo('harga-mandiri')}
               className="btn-press min-h-[48px] inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-bold text-base shadow-lg shadow-black/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-400 focus-visible:ring-offset-2 focus-visible:ring-offset-blue-950"
             >
-              <span>Lihat Kelas &amp; Jadwal</span>
+              <span>Pilih Paket App Only</span>
               <ArrowRight className="w-5 h-5 shrink-0" aria-hidden="true" />
             </button>
             <a
-              href={LMS_APP_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#harga-pendampingan"
               className="btn-press min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white text-blue-950 hover:bg-blue-50 font-bold text-base shadow-lg shadow-black/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-blue-950"
             >
-              <span>Coba Gratis Materi N5 di LMS</span>
+              <span>Butuh Pendampingan Sensei?</span>
               <ArrowUpRight
                 className="w-5 h-5 text-red-600 shrink-0"
                 aria-hidden="true"
@@ -62,16 +56,15 @@ export default function Hero() {
 
           <div className="mt-3.5 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs sm:text-sm text-blue-100">
             <span>
-              Akun gratis langsung membuka materi lengkap JLPT N5 tanpa kartu
-              kredit.
+              Belum ingin membeli? Kamu bisa mulai dari materi JLPT N5 gratis di DinJP LMS.
             </span>
             <button
               type="button"
-              onClick={() => scrollTo('sistem')}
+              onClick={() => window.open(LMS_APP_URL, '_blank', 'noopener,noreferrer')}
               className="min-h-[36px] inline-flex items-center gap-1.5 font-semibold text-white hover:text-red-300 underline underline-offset-4 decoration-white/40 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white rounded"
             >
               <PlayCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
-              <span>Lihat preview LMS</span>
+              <span>Coba N5 Gratis</span>
             </button>
           </div>
 

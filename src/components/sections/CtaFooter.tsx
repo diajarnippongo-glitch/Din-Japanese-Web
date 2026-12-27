@@ -29,20 +29,18 @@ export default function CtaFooter() {
       >
         <Reveal className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-3xl sm:text-5xl font-extrabold text-white leading-tight tracking-tight">
-            Siap Mulai Persiapan JLPT Bareng Aku?
+            Mulai dari Belajar Mandiri, Tambah Pendampingan Jika Perlu
           </h2>
           <p className="mt-4 sm:mt-5 text-blue-100 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
-            Pilih kelas N4 atau N3 sesuai target ujianmu. Kalau masih ragu
-            menentukan level atau jadwal yang pas, kamu bisa ngobrol dulu lewat
-            WhatsApp sebelum mendaftar.
+            Pilih paket App Only untuk belajar dengan ritmemu sendiri. Kalau kamu merasa perlu arahan dan evaluasi langsung, kamu bisa memilih program dengan pendampingan Sensei.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
             <button
               type="button"
-              onClick={() => scrollToSection('harga')}
+              onClick={() => scrollToSection('harga-mandiri')}
               className="btn-press w-full sm:w-auto min-h-[52px] inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-xl bg-red-600 hover:bg-red-500 text-white text-base font-bold shadow-xl shadow-black/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-400 focus-visible:ring-offset-2 focus-visible:ring-offset-blue-950"
             >
-              <span>Lihat Pilihan Kelas &amp; Harga</span>
+              <span>Lihat Paket App Only</span>
               <ArrowRight className="w-5 h-5 shrink-0" aria-hidden="true" />
             </button>
             <a
@@ -79,8 +77,7 @@ export default function CtaFooter() {
                 </span>
               </div>
               <p className="mt-4 text-blue-100 text-sm leading-relaxed max-w-xs">
-                Kelas persiapan live JLPT N4 &amp; N3 bersama Bagas Sensei,
-                dilengkapi latihan harian mandiri di Web App DinJP LMS.
+                Belajar Bahasa Jepang dengan DinJP LMS. Pilih belajar mandiri atau tambahkan pendampingan Sensei sesuai kebutuhanmu.
               </p>
             </div>
 
@@ -105,18 +102,17 @@ export default function CtaFooter() {
 
             <div className="pr-14 sm:pr-0">
               <h3 className="text-white font-semibold text-base mb-3">
-                Jadwal &amp; Kuota Kelas
+                Butuh Pendampingan?
               </h3>
               <p className="text-blue-100 text-sm mb-4 leading-relaxed">
-                Maksimal 10 siswa per kelas. Tersedia jadwal Weekdays 18.00 WIB
-                (20.00 JST) dan kelas Weekend dengan jam fleksibel.
+                Kalau belajar sendiri terasa kurang terarah, tersedia kelas pendampingan dengan jadwal Weekdays dan Weekend.
               </p>
               <button
                 type="button"
-                onClick={() => scrollToSection('harga')}
+                onClick={() => scrollToSection('harga-pendampingan')}
                 className="btn-press min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white text-sm font-bold shadow-md shadow-black/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-400"
               >
-                <span>Cek Jadwal &amp; Biaya</span>
+                <span>Lihat Program Pendampingan</span>
                 <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
               </button>
             </div>

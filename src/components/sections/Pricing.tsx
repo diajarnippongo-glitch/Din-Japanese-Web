@@ -200,6 +200,127 @@ export default function Pricing() {
   return (
     <section id="harga" className="py-16 sm:py-24 bg-white scroll-mt-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        {/* Pilihan akses LMS mandiri dan program N5 */}
+        <div id="harga-mandiri" className="mt-16 border-t border-slate-200 pt-12 scroll-mt-20">
+          <Reveal className="text-center max-w-2xl mx-auto">
+            <h3 className="text-2xl sm:text-3xl font-extrabold text-blue-950 tracking-tight">
+              Pilih Cara Belajar yang Sesuai Kebutuhanmu
+            </h3>
+            <p className="mt-3 text-slate-600 text-base leading-relaxed">
+              Mulai dari App Only untuk belajar mandiri sesuai ritmemu. Jika masih ingin mencoba, tersedia N5 gratis. Butuh arahan langsung? Pilih program pendampingan di bawah.
+            </p>
+          </Reveal>
+
+          <div className="mt-8 grid md:grid-cols-3 gap-5 max-w-6xl mx-auto items-stretch">
+            <article className="rounded-2xl border-2 border-blue-950/15 bg-blue-50/30 p-6 flex flex-col shadow-sm">
+              <span className="self-start rounded-full bg-slate-100 text-blue-950 px-3 py-1 text-xs font-bold">
+                App Only · Belajar mandiri
+              </span>
+              <h4 className="mt-4 text-xl font-extrabold text-blue-950">App Only N4</h4>
+              <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+                Akses DinJP LMS N4 untuk belajar mandiri sesuai ritmemu.
+              </p>
+              <div className="mt-5 space-y-2">
+                <p className="text-sm text-slate-600">30 hari <strong className="text-blue-950">Rp49.000</strong></p>
+                <p className="text-sm text-slate-600">Lifetime <strong className="text-blue-950">Rp199.000</strong></p>
+              </div>
+              <a
+                href="https://dinjp-lms.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-press mt-auto pt-6"
+              >
+                <span className="w-full min-h-[46px] inline-flex items-center justify-center rounded-xl bg-blue-950 hover:bg-blue-900 px-5 py-3 text-white text-sm font-bold">
+                  Buka DinJP LMS
+                </span>
+              </a>
+              <a
+                href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Halo Sensei, saya ingin bertanya tentang paket App Only N4.')}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 text-center text-sm font-semibold text-blue-900 underline underline-offset-4"
+              >
+                Tanya Sensei (opsional)
+              </a>
+            </article>
+
+
+
+            <article className="rounded-2xl border-2 border-blue-950/15 bg-blue-50/30 p-6 flex flex-col shadow-sm">
+              <span className="self-start rounded-full bg-slate-100 text-blue-950 px-3 py-1 text-xs font-bold">
+                App Only · Belajar mandiri
+              </span>
+              <h4 className="mt-4 text-xl font-extrabold text-blue-950">App Only N3</h4>
+              <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+                Akses DinJP LMS N3 untuk belajar mandiri sesuai ritmemu.
+              </p>
+              <div className="mt-5 space-y-2">
+                <p className="text-sm text-slate-600">30 hari <strong className="text-blue-950">Rp59.000</strong></p>
+                <p className="text-sm text-slate-600">Lifetime <strong className="text-blue-950">Rp299.000</strong></p>
+              </div>
+              <a
+                href="https://dinjp-lms.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-press mt-auto pt-6"
+              >
+                <span className="w-full min-h-[46px] inline-flex items-center justify-center rounded-xl bg-blue-950 hover:bg-blue-900 px-5 py-3 text-white text-sm font-bold">
+                  Buka DinJP LMS
+                </span>
+              </a>
+              <a
+                href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Halo Sensei, saya ingin bertanya tentang paket App Only N3.')}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 text-center text-sm font-semibold text-blue-900 underline underline-offset-4"
+              >
+                Tanya Sensei (opsional)
+              </a>
+            </article>
+
+            <article className="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-6 flex flex-col">
+              <span className="self-start rounded-full bg-emerald-100 text-emerald-800 px-3 py-1 text-xs font-bold">
+                Coba gratis
+              </span>
+              <h4 className="mt-4 text-xl font-extrabold text-blue-950">N5 Mandiri</h4>
+              <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+                Mulai belajar dasar Bahasa Jepang dengan materi JLPT N5 di DinJP LMS.
+              </p>
+              <p className="mt-5 text-3xl font-extrabold text-blue-950">Rp0</p>
+              <a
+                href="https://dinjp-lms.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-press mt-auto pt-6"
+              >
+                <span className="w-full min-h-[46px] inline-flex items-center justify-center rounded-xl bg-blue-950 hover:bg-blue-900 px-5 py-3 text-white text-sm font-bold">
+                  Mulai N5 Gratis
+                </span>
+              </a>
+            </article>
+          </div>
+
+          <div className="mt-6 max-w-6xl mx-auto rounded-2xl border border-red-200 bg-red-50/60 p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
+            <div>
+              <span className="text-xs font-bold text-red-700">Program pendampingan 3 bulan</span>
+              <h4 className="mt-1 text-xl font-extrabold text-blue-950">Kelas N5 Bersama Sensei</h4>
+              <p className="mt-1 text-sm text-slate-600">
+                Untuk pemula yang ingin belajar dari awal dengan pendampingan langsung.
+              </p>
+              <p className="mt-3 text-2xl font-extrabold text-blue-950">Rp999.000 <span className="text-sm font-semibold text-slate-500">/ 3 bulan</span></p>
+            </div>
+            <a
+              href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Halo Sensei, saya tertarik dengan Kelas N5 bersama Sensei. Boleh info jadwal dan pendaftarannya?')}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-press shrink-0 min-h-[48px] inline-flex items-center justify-center gap-2 rounded-xl bg-red-700 hover:bg-red-600 px-6 py-3 text-white text-sm font-bold"
+            >
+              <MessageCircle className="w-5 h-5" aria-hidden="true" />
+              Konsultasi &amp; Daftar via WA
+            </a>
+          </div>
+        </div>
+
         <Reveal className="text-center max-w-2xl mx-auto">
           <div className="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-red-50 border border-red-200 text-red-700 text-xs sm:text-sm font-bold mb-4">
             <span>{activePromo.badgeLabel}</span>
@@ -211,12 +332,11 @@ export default function Pricing() {
             </span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-blue-950 tracking-tight">
-            Pilihan Kelas Intensif JLPT
+          <h2 id="harga-pendampingan" className="text-3xl sm:text-4xl font-extrabold text-blue-950 tracking-tight scroll-mt-20">
+            Belajar dengan Pendampingan Sensei
           </h2>
           <p className="mt-3.5 text-slate-600 text-base sm:text-lg leading-relaxed">
-            Pilih level targetmu dan skema pembayaran yang paling nyaman. Setiap
-            kelas aku batasi maksimal 10 siswa supaya progresmu terpantau.
+            Kalau kamu membutuhkan arahan, evaluasi, dan sesi belajar langsung, pilih program pendampingan sesuai level JLPT-mu.
           </p>
 
           {/* Sliding pill toggle: Paket 3 Bulan | Bulanan */}
@@ -441,6 +561,8 @@ export default function Pricing() {
             );
           })}
         </div>
+
+
       </div>
     </section>
   );
